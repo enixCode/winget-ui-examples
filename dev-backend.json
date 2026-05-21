@@ -1,0 +1,30 @@
+{
+  "name": "Backend Dev",
+  "description": "Containers, databases, and ops tooling",
+  "packageGroups": {
+    "Containers": [
+      { "name": "Docker Desktop", "id": "Docker.DockerDesktop", "selected": true }
+    ],
+    "Source control": [
+      { "name": "Git",        "id": "Git.Git",     "selected": true },
+      { "name": "GitHub CLI", "id": "GitHub.cli",  "selected": true },
+      { "name": "lazygit",    "id": "JesseDuffield.lazygit", "selected": true }
+    ],
+    "Editors": [
+      { "name": "VS Code", "id": "Microsoft.VisualStudioCode", "selected": true },
+      { "name": "Neovim",  "id": "Neovim.Neovim",              "selected": false }
+    ],
+    "Database tools": [
+      { "name": "DBeaver", "id": "dbeaver.dbeaver", "selected": true }
+    ],
+    "CLI utilities": [
+      { "name": "fzf",     "id": "junegunn.fzf",          "selected": true },
+      { "name": "ripgrep", "id": "BurntSushi.ripgrep.MSVC", "selected": true },
+      { "name": "fd",      "id": "sharkdp.fd",            "selected": true },
+      { "name": "jq",      "id": "jqlang.jq",             "selected": true }
+    ],
+    "Terminal": [
+      { "name": "Windows Terminal", "id": "Microsoft.WindowsTerminal", "selected": true }
+    ]
+  }
+}

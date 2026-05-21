@@ -1,0 +1,18 @@
+{
+  "name": "Minimal",
+  "description": "Bare essentials for any Windows machine",
+  "packageGroups": {
+    "Core": [
+      { "name": "Git",              "id": "Git.Git",                    "selected": true },
+      { "name": "7-Zip",            "id": "7zip.7zip",                  "selected": true },
+      { "name": "Windows Terminal", "id": "Microsoft.WindowsTerminal",  "selected": true }
+    ],
+    "Editor": [
+      { "name": "VS Code", "id": "Microsoft.VisualStudioCode", "selected": true }
+    ],
+    "Browser": [
+      { "name": "Firefox", "id": "Mozilla.Firefox", "selected": true },
+      { "name": "Brave",   "id": "Brave.Brave",    "selected": false }
+    ]
+  }
+}

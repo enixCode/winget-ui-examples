@@ -1,0 +1,24 @@
+{
+  "name": "Frontend Dev",
+  "description": "Node, package managers, browsers, and design helpers",
+  "packageGroups": {
+    "Runtime": [
+      { "name": "Node.js (LTS)", "id": "OpenJS.NodeJS.LTS", "selected": true },
+      { "name": "pnpm",          "id": "pnpm.pnpm",        "selected": true },
+      { "name": "Bun",           "id": "Oven-sh.Bun",      "selected": false }
+    ],
+    "Tools": [
+      { "name": "Git",        "id": "Git.Git",                       "selected": true },
+      { "name": "GitHub CLI", "id": "GitHub.cli",                    "selected": true },
+      { "name": "VS Code",    "id": "Microsoft.VisualStudioCode",    "selected": true },
+      { "name": "Windows Terminal", "id": "Microsoft.WindowsTerminal", "selected": true }
+    ],
+    "Browsers": [
+      { "name": "Firefox Developer Edition", "id": "Mozilla.Firefox.DeveloperEdition", "selected": true },
+      { "name": "Brave",                     "id": "Brave.Brave",                       "selected": false }
+    ],
+    "Design": [
+      { "name": "Figma", "id": "Figma.Figma", "selected": false }
+    ]
+  }
+}
