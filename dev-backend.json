@@ -21,7 +21,8 @@
       { "name": "fzf",     "id": "junegunn.fzf",          "selected": true },
       { "name": "ripgrep", "id": "BurntSushi.ripgrep.MSVC", "selected": true },
       { "name": "fd",      "id": "sharkdp.fd",            "selected": true },
-      { "name": "jq",      "id": "jqlang.jq",             "selected": true }
+      { "name": "jq",      "id": "jqlang.jq",             "selected": true },
+      { "name": "age",     "id": "FiloSottile.age",       "selected": true }
     ],
     "Terminal": [
       { "name": "Windows Terminal", "id": "Microsoft.WindowsTerminal", "selected": true }
